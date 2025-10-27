@@ -1,0 +1,9 @@
+{
+  "terminal.integrated.defaultProfile.windows": "Anaconda CMD",
+  "terminal.integrated.profiles.windows": {
+    "Anaconda CMD": {
+      "path": "C:\\Windows\\System32\\cmd.exe",
+      "args": ["/K", "C:\\ProgramData\\Anaconda3\\Scripts\\activate.bat rasa310"]
+    }
+  }
+}
